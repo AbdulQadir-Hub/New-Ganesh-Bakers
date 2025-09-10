@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header Container */
+.header {
+  background-color: #ffe5b4;
+  padding: 20px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-bottom: 5px solid #e67e22;
+  flex-wrap: wrap;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+/* ======= Logo Section ======= */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-bg {
+  background-color: #ff8c42;
+  padding: 15px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+}
+
+.logo-bg:hover {
+  transform: scale(1.1);
+}
+
+/* Logo */
+.logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+/* Title and Tagline */
+.text-container {
+  text-align: left;
+}
+
+.title {
+  font-size: 34px;
+  font-weight: bold;
+  color: #5a3110;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #a65d1a;
+  font-style: italic;
+}
+
+/* ======= Navigation Bar ======= */
+.nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-grow: 1;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  justify-content: flex-end;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 14px 22px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #5a3110;
+  transition: all 0.3s;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  background-color: #e67e22;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* ======= Hamburger Menu (Right Most Side) ======= */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+}
+
+/* Hamburger Lines */
+.hamburger .line {
+  width: 30px;
+  height: 3px;
+  background-color: #5a3110;
+  transition: all 0.3s;
+}
+
+/* Hamburger Animation */
+.hamburger.active .line:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .line:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ======= Mobile Nav Links ======= */
+.nav-links.open {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffe5b4;
+  position: absolute;
+  top: 100px;
+  right: 0;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+
+/* ======= RESPONSIVE DESIGN (NO ALIGNMENT BREAK) ======= */
+
+/* ✅ Mobile Devices (Android/iOS) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 15px 20px;
+    position: relative;
+  }
+
+  .text-container {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #ffe5b4;
+    position: absolute;
+    top: 100px;
+    right: 0;
+    z-index: 999;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  /* ✅ FIXING OVERLAPPING OF HAMBURGER WITH P TAG */
+  .hamburger {
+    display: flex;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    z-index: 1000;
+  }
+
+  /* ✅ Push the text-container down slightly */
+  .text-container {
+    margin-top: 50px;
+  }
+}
+
+/* ✅ Tablets */
+@media (max-width: 992px) {
+  .header {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .nav-link {
+    padding: 10px 18px;
+  }
+
+  .logo {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/* ✅ Laptops */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .header {
+    padding: 20px 60px;
+  }
+
+  .nav-links {
+    justify-content: flex-end;
+  }
+
+  .nav-link {
+    font-size: 18px;
+  }
+
+  .logo {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+/* ✅ Large Screens */
+@media (min-width: 1200px) {
+  .header {
+    padding: 20px 100px;
+  }
+
+  .nav-links {
+    justify-content: flex-end;
+  }
+
+  .logo {
+    width: 110px;
+    height: 110px;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+}
+
+/* ✅ Ultra Large Screens (4K) */
+@media (min-width: 1600px) {
+  .header {
+    padding: 20px 140px;
+  }
+
+  .nav-links {
+    justify-content: flex-end;
+  }
+
+  .logo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .title {
+    font-size: 45px;
+  }
+
+  .subtitle {
+    font-size: 20px;
+  }
+}

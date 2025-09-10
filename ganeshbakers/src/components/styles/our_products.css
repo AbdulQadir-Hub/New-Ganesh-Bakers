@@ -1,0 +1,119 @@
+/* styles/our_products.css */
+
+:root {
+  --primary-color: #ff6363;
+  --secondary-color: #ffa600;
+  --background-color: #f8f8f8;
+  --text-color: #444;
+  --card-background: #ffffff;
+  --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --border-radius: 10px;
+}
+
+.products-container {
+  padding: 60px 5%;
+  background-color: var(--background-color);
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  width: 120px;
+  height: 4px;
+  background-color: var(--secondary-color);
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.product-category {
+  background-color: var(--card-background);
+  border-radius: var(--border-radius);
+  padding: 30px 20px;
+  margin-bottom: 40px;
+  box-shadow: var(--box-shadow);
+  transition: all 0.4s;
+}
+
+.product-category:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.product-category h2 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: 10px;
+}
+
+.product-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.product-category li {
+  font-size: 1rem;
+  color: var(--text-color);
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+  transition: all 0.3s;
+}
+
+.product-category li:last-child {
+  border-bottom: none;
+}
+
+.product-category li:hover {
+  color: var(--primary-color);
+  padding-left: 10px;
+  transform: scale(1.02);
+}
+
+.snacks-description {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .products-container {
+    padding: 40px 3%;
+  }
+
+  .product-category h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .product-category {
+    padding: 20px;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .section-title {
+    font-size: 2rem;
+  }
+}

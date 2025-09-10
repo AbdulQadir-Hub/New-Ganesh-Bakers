@@ -1,0 +1,477 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.nav {
+  overflow: visible;
+}
+
+.reasons {
+  overflow: visible;
+}
+
+.nav-links,
+.reasons {
+  overflow-y: hidden;
+}
+
+.home-container {
+  font-family: 'Poppins', sans-serif;
+  color: #4d4d4d;
+  background-color: #fffaf0;
+  animation: fadeIn 1.5s ease-in;
+  max-width: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.introduction {
+  text-align: center;
+  padding: 60px 15px;
+  background-color: #f8f8f8;
+  border-bottom: 5px solid #d2691e;
+  border-radius: 0 0 30px 30px;
+  max-width: 100%;
+}
+
+.introduction h1 {
+  font-size: clamp(2rem, 4vw, 4rem);
+  color: #d2691e;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.introduction h1:hover {
+  transform: scale(1.05);
+  color: #e67e22;
+}
+
+.introduction p {
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.8;
+  color: #4d4d4d;
+}
+
+.image-section {
+  text-align: center;
+  position: relative;
+  margin: 50px 0;
+  max-width: 100%;
+}
+
+.image-overlay {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  max-width: 100%;
+}
+
+.bakery-image {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease-in-out;
+}
+
+.bakery-image:hover {
+  transform: scale(1.05);
+  filter: brightness(0.9);
+}
+
+.image-text {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(255, 182, 193, 0.9);
+  color: #4d4d4d;
+  padding: 20px 50px;
+  border-radius: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease-in-out;
+}
+
+.image-text:hover {
+  transform: scale(1.1);
+  background-color: #ffb6c1;
+  color: #000;
+}
+
+.image-text h2 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 5px;
+}
+.image-text p {
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+}
+
+.why-choose-us {
+  padding: 60px 15px;
+  background-color: #f8f8f8;
+}
+
+.why-choose-us h2 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #d2691e;
+  text-transform: uppercase;
+}
+
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.reason-item {
+  text-align: center;
+  padding: 25px;
+  background-color: #fff3e0;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.reason-item:hover {
+  transform: scale(1.05);
+  background-color: #ffe5b4;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.reason-item .icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #d2691e;
+  transition: transform 0.3s ease;
+}
+.reason-item:hover .icon {
+  transform: rotate(15deg);
+  color: #e67e22;
+}
+
+@media (max-width: 576px) {
+  .introduction h1 {
+    font-size: 1.5rem;
+  }
+
+  .introduction p {
+    font-size: 0.9rem;
+  }
+
+  .reasons {
+    grid-template-columns: 1fr;
+  }
+
+  .bakery-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 992px) {
+  .reasons {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bakery-image {
+    height: 350px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  .reasons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .image-text {
+    padding: 20px 60px;
+  }
+
+  .bakery-image {
+    height: 450px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .reasons {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .bakery-image {
+    height: 600px;
+  }
+}
+
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+ */
+
+ * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+ }
+
+ html,
+ body {
+   max-width: 100%;
+   overflow-x: hidden;
+ }
+
+ /* ======= Global Styling ======= */
+ .home-container {
+   font-family: 'Poppins', sans-serif;
+   color: #333;
+   background-color: #fdfcfa;
+   animation: fadeIn 1.5s ease-in;
+   max-width: 100%;
+ }
+
+ @keyframes fadeIn {
+   from {
+     opacity: 0;
+   }
+
+   to {
+     opacity: 1;
+   }
+ }
+
+ /* ======= Introduction Section ======= */
+ .introduction {
+   text-align: center;
+   padding: 80px 20px;
+   background-color: #f9f4ef;
+   border-bottom: 6px solid #b45f06;
+   border-radius: 0 0 40px 40px;
+   max-width: 100%;
+ }
+
+ .introduction h1 {
+   font-size: clamp(2rem, 4vw, 4rem);
+   color: #b45f06;
+   text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+   transition: transform 0.3s ease-in-out;
+ }
+
+ .introduction h1:hover {
+   transform: scale(1.05);
+   color: #e67e22;
+ }
+
+ .introduction p {
+   font-size: clamp(1rem, 1.5vw, 1.3rem);
+   max-width: 800px;
+   margin: 20px auto 0;
+   line-height: 1.9;
+   color: #555;
+   font-weight: 500;
+ }
+
+ /* ======= Image Section ======= */
+ .image-section {
+   text-align: center;
+   position: relative;
+   margin: 60px 0;
+   max-width: 100%;
+ }
+
+ .image-overlay {
+   position: relative;
+   overflow: hidden;
+   border-radius: 20px;
+   max-width: 100%;
+ }
+
+ .bakery-image {
+   width: 100%;
+   height: 65vh;
+   object-fit: cover;
+   border-radius: 20px;
+   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+   transition: transform 0.6s ease-in-out;
+ }
+
+ .bakery-image:hover {
+   transform: scale(1.05);
+   filter: brightness(0.85);
+ }
+
+ .image-text {
+   position: absolute;
+   bottom: 20px;
+   left: 50%;
+   transform: translateX(-50%);
+   background-color: rgba(255, 255, 255, 0.9);
+   color: #333;
+   padding: 18px 50px;
+   border-radius: 15px;
+   font-weight: bold;
+   letter-spacing: 1px;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+   transition: transform 0.5s ease-in-out;
+ }
+
+ .image-text:hover {
+   transform: scale(1.1);
+   background-color: #fce3c2;
+   color: #000;
+ }
+
+ .image-text h2 {
+   font-size: clamp(1.5rem, 3vw, 2.5rem);
+   margin-bottom: 5px;
+ }
+
+ .image-text p {
+   font-size: clamp(0.9rem, 1.2vw, 1rem);
+ }
+
+ /* ======= Why Choose Us Section ======= */
+ .why-choose-us {
+   padding: 80px 20px;
+   background-color: #fdf9f4;
+ }
+
+ .why-choose-us h2 {
+   text-align: center;
+   font-size: clamp(2rem, 4vw, 3rem);
+   color: #b45f06;
+   text-transform: uppercase;
+   font-weight: bold;
+   letter-spacing: 2px;
+   margin-bottom: 50px;
+ }
+
+ .reasons {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+   gap: 30px;
+   max-width: 1200px;
+   margin: 0 auto;
+ }
+
+ .reason-item {
+   text-align: center;
+   padding: 30px;
+   background-color: #fff;
+   border-radius: 15px;
+   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+   transition: all 0.4s ease;
+   cursor: pointer;
+   border: 1px solid #f0e6dc;
+ }
+
+ .reason-item:hover {
+   transform: scale(1.05);
+   background-color: #ffedd1;
+   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+ }
+
+ .reason-item .icon {
+   font-size: 3rem;
+   margin-bottom: 15px;
+   color: #b45f06;
+   transition: transform 0.3s ease;
+ }
+
+ .reason-item:hover .icon {
+   transform: rotate(10deg);
+   color: #e67e22;
+ }
+
+ /* ======= Media Queries ======= */
+ @media (max-width: 576px) {
+   .introduction h1 {
+     font-size: 1.5rem;
+   }
+
+   .introduction p {
+     font-size: 0.9rem;
+   }
+
+   .reasons {
+     grid-template-columns: 1fr;
+   }
+
+   .bakery-image {
+     height: 250px;
+   }
+ }
+
+ @media (max-width: 992px) {
+   .reasons {
+     grid-template-columns: 1fr 1fr;
+   }
+
+   .bakery-image {
+     height: 350px;
+   }
+ }
+
+ @media (min-width: 992px) and (max-width: 1200px) {
+   .reasons {
+     grid-template-columns: repeat(3, 1fr);
+   }
+
+   .image-text {
+     padding: 20px 60px;
+   }
+
+   .bakery-image {
+     height: 450px;
+   }
+ }
+
+ @media (min-width: 1600px) {
+   .reasons {
+     grid-template-columns: repeat(4, 1fr);
+   }
+
+   .bakery-image {
+     height: 600px;
+   }
+ }
+
+ /* ======= Smooth Scrollbar ======= */
+ html {
+   scroll-behavior: smooth;
+ }
+
+ body::-webkit-scrollbar {
+   width: 8px;
+ }
+
+ body::-webkit-scrollbar-thumb {
+   background-color: #d2691e;
+   border-radius: 10px;
+ }
